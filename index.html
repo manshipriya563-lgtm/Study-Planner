@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📚 Study Planner</h1>
+
+<div class="top-bar">
+<button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+<input type="text" id="searchInput" placeholder="🔍 Search tasks..." onkeyup="displayTasks()">
+</div>
+
+<div class="task-bar">
+<input type="text" id="taskInput" placeholder="Enter task">
+<input type="date" id="taskDate">
+<input type="time" id="taskTime">
+
+<select id="priority">
+  <option value="low">Low</option>
+  <option value="medium">Medium</option>
+  <option value="high">High</option>
+</select>
+
+<button onclick="addTask()">Add Task</button>
+</div>
+
+<div id="progressContainer">
+  <div id="progressBar"></div>
+</div>
+<p id="progressText"></p> 
+
+<ul id="taskList"></ul>
+
+<div>
+  <button onclick="filterTasks('all')">All</button>
+  <button onclick="filterTasks('completed')">Completed</button>
+  <button onclick="filterTasks('pending')">Pending</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

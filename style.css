@@ -1,0 +1,145 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #f4f4f4;
+}
+
+input, button {
+  padding: 10px;
+  margin: 5px;
+}
+
+li {
+  list-style: none;
+  background: white;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+#progressContainer {
+  width: 80%;
+  margin: 10px auto;
+  background: #ddd;
+  border-radius: 20px;
+  height: 20px;
+}
+
+#progressBar {
+  height: 100%;
+  width: 0%;
+  background: green;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.dark li {
+  background: #1e1e1e;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.high {
+  border-left: 5px solid red;
+}
+
+.medium {
+  border-left: 5px solid orange;
+}
+
+.low {
+  border-left: 5px solid green;
+}
+
+#searchInput {
+  width: 60%;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+.top-bar button {
+  white-space: nowrap;
+}
+
+/* Top row */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  margin: 20px auto;
+}
+
+/* Search bar styling */
+#searchInput {
+  flex: 1;
+  margin-left: 15px;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+/* Second row */
+.task-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 768px) {
+
+  /* Top bar becomes vertical */
+  .top-bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  #searchInput {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .top-bar button {
+    width: 100%;
+  }
+
+  /* Task bar stacks nicely */
+  .task-bar {
+    flex-direction: column;
+    align-items: stretch;
+    width: 90%;
+    margin: auto;
+  }
+
+  .task-bar input,
+  .task-bar select,
+  .task-bar button {
+    width: 100%;
+  }
+
+  /* Task list spacing */
+  li {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  /* Progress bar width */
+  #progressContainer {
+    width: 90%;
+  }
+}
